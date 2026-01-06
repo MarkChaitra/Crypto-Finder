@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+
+        <div class="header-content">
+            <i class="bi bi-cash-coin"></i>
+            <span>Crypto Finder</span>
+
+            <input type="search" name="searchCrypto" id="searchCrypto" placeholder="Search crypto" maxlength="20">
+            <button type="button" id="searchButton">Search</button>
+        </div>
+
+        <table id="cryptoCharts">
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>1hr %</th>
+                <th>24hr %</th>
+                <th>7d %</th>
+                <th>Market Cap</th>
+                <th>Volume (24hr)</th>
+                <th>Circulating Supply</th>
+            </tr>
+        </table>
+
+    </div>
+
+
+
+
+    <script src="backend.js"></script>
+</body>
+</html>

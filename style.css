@@ -1,0 +1,35 @@
+html, body{
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(0, 2, 18);
+}
+*{
+    box-sizing: border-box;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 100%;
+    height: auto;
+    margin-top: 300px;
+}
+.header-content{
+    text-align: center;
+    margin: 20px;
+}
+.header-content i, span{
+    font-size: 20px;
+}
+table{
+    border-collapse: collapse;
+    width: 90%;
+    margin: 0 auto;
+}
+th, td{
+    border-top: 1px solid rgb(67, 67, 67);
+    border-bottom: 1px solid rgb(67, 67, 67);
+    padding: 10px;
+}
+#searchCrypto, #searchButton{
+    color: black;
+}
